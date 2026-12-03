@@ -1,0 +1,31 @@
+:root {
+    --ink: #12303a;
+    --teal: #0e6b73;
+    --teal-dark: #0a4f55;
+    --mint: #e4f3f0;
+    --sky: #f5fafa;
+    --white: #ffffff;
+    --line: #cfe3e0;
+    --danger: #b3261e;
+
+    --radius: 10px;
+    --gap: 1.5rem;
+
+    --font: "Segoe UI", Roboto, Arial, sans-serif;
+}
+{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+
+    font-family: var(--font);
+    color: var(--ink);
+    background: var(--sky);
+    line-height: 1.6;
+}
