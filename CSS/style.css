@@ -13,40 +13,18 @@
 
     --font: "Segoe UI", Roboto, Arial, sans-serif;
 }
+
 * {
     box-sizing: border-box;
     margin: 0;
     padding: 0;
 }
-
-html {
-    scroll-behavior: smooth;
-}
-
 body {
     min-height: 100vh;
     display: flex;
     flex-direction: column;
-    gap: 2rem;
-    padding: 2rem 1.25rem;
-    background: var(--teal-dark);
-}
+    padding-left: 220px;
 
-.logo {
-    color: var(--white);
-    font-size: 1.35rem;
-    font-weight: 700;
-    text-decoration: none;
-}
-
-.nav-toggle {
-    display: none;
-}
-
-.nav-list {
-    list-style: none;
-    display: flex;
-    flex-direction: column;
     font-family: var(--font);
     color: var(--ink);
     background: var(--sky);
