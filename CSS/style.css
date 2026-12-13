@@ -899,7 +899,8 @@ a {
 
 .orthodontia-page,
 .protetika-page,
-.pediatrike-page {
+.pediatrike-page,
+.stomatologji-page,
     width: min(100%, 1120px);
     max-width: none;
     min-height: auto;
@@ -909,7 +910,8 @@ a {
 
 .orthodontia-hero,
 .protetika-hero,
-.pediatrike-hero {
+.pediatrike-hero,
+.stomatologji-hero,
     display: grid;
     grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
     align-items: center;
@@ -923,7 +925,8 @@ a {
 
 .orthodontia-copy h1,
 .protetika-copy h1,
-.pediatrike-copy h1 {
+.pediatrike-copy h1,
+.stomatologji-copy h1,
     color: var(--teal-dark);
     font-size: clamp(2.5rem, 5vw, 4rem);
     line-height: 1.1;
@@ -931,14 +934,16 @@ a {
 
 .orthodontia-copy .service-detail-intro,
 .protetika-copy .service-detail-intro,
-.pediatrike-copy .service-detail-intro {
+.pediatrike-copy .service-detail-intro,
+.stomatologji-copy .service-detail-intro,
     max-width: 520px;
     margin: 1rem 0 1.5rem;
 }
 
 .orthodontia-visual,
 .protetika-visual,
-.pediatrike-visual {
+.pediatrike-visual,
+.stomatologji-visual,
     position: relative;
     overflow: hidden;
     margin: 0;
@@ -949,7 +954,8 @@ a {
 
 .orthodontia-visual img,
 .protetika-visual img,
-.pediatrike-visual img {
+.pediatrike-visual img,
+.stomatologji-visual img,
     display: block;
     width: 100%;
     aspect-ratio: 2 / 1;
@@ -959,33 +965,38 @@ a {
 }
 
 .protetika-visual img,
-.pediatrike-visual img {
+.pediatrike-visual img,
+.stomatologji-visual img,
     aspect-ratio: 3 / 2;
 }
 
 .orthodontia-visual:hover img,
 .protetika-visual:hover img,
-.pediatrike-visual:hover img {
+.pediatrike-visual:hover img,
+.stomatologji-visual:hover img,
     transform: scale(1.03);
 }
 
 .orthodontia-details,
 .protetika-details,
-.pediatrike-details {
+.pediatrike-details,
+.stomatologji-details,
     max-width: 800px;
     margin: 3rem auto 0;
 }
 
 .orthodontia-details h2,
 .protetika-details h2,
-.pediatrike-details h2 {
+.pediatrike-details h2,
+.stomatologji-details h2,
     margin-top: 0;
     color: var(--teal-dark);
 }
 
 .orthodontia-details .service-includes,
 .protetika-details .service-includes,
-.pediatrike-details .service-includes {
+.pediatrike-details .service-includes,
+.stomatologji-details .service-includes,
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 0.75rem;
@@ -1000,7 +1011,8 @@ a {
 
 .orthodontia-details .service-includes li,
 .protetika-details .service-includes li,
-.pediatrike-details .service-includes li {
+.pediatrike-details .service-includes li,
+.stomatologji-details .service-includes li,
     padding: 0.85rem 1rem;
     border-radius: var(--radius);
     background: var(--sky);
@@ -1009,20 +1021,23 @@ a {
 @media (max-width: 760px) {
     .orthodontia-page,
     .protetika-page,
-    .pediatrike-page {
+    .pediatrike-page,
+    .stomatologji-page,
         padding: 2rem 1.25rem;
     }
 
     .orthodontia-hero,
     .protetika-hero,
-    .pediatrike-hero {
+    .pediatrike-hero,
+    .stomatologji-hero,
         grid-template-columns: 1fr;
         gap: 1.5rem;
     }
 
     .orthodontia-details .service-includes,
     .protetika-details .service-includes,
-    .pediatrike-details .service-includes {
+    .pediatrike-details .service-includes,
+    .stomatologji-details .service-includes,
         grid-template-columns: 1fr;
     }
 }
