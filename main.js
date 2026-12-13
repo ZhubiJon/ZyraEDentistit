@@ -2,6 +2,13 @@ const header = document.querySelector(".site-header");
 const navToggle = document.querySelector(".nav-toggle");
 const nav = header ? header.querySelector("nav") : null;
 const loggedInUser = sessionStorage.getItem("loggedInUser");
+const loginPath = window.location.pathname.toLowerCase().includes("/sherbimetdetaje/")
+    ? "../hyr.html"
+    : "hyr.html";
+const logOut = () => {
+    sessionStorage.removeItem("loggedInUser");
+    window.location.href = loginPath;
+};
 
 if (header && navToggle) {
     navToggle.addEventListener("click", () => {
@@ -10,33 +17,32 @@ if (header && navToggle) {
     });
 }
 
-if (nav && loggedInUser) {
+if (nav) {
     const userPanel = document.createElement("div");
     userPanel.className = "nav-user";
-
-    const userLabel = document.createElement("span");
-    userLabel.className = "nav-user-label";
-    userLabel.textContent = "Kyçur si";
-
-    const userEmail = document.createElement("strong");
-    userEmail.className = "nav-user-email";
-    userEmail.textContent = loggedInUser;
-
-    const userRow = document.createElement("div");
-    userRow.className = "nav-user-row";
 
     const logoutButton = document.createElement("button");
     logoutButton.className = "nav-logout";
     logoutButton.type = "button";
-    logoutButton.textContent = "Dil";
-    logoutButton.addEventListener("click", () => {
-        sessionStorage.removeItem("loggedInUser");
-        const isServiceDetailPage = window.location.pathname.toLowerCase().includes("/sherbimetdetaje/");
-        window.location.href = isServiceDetailPage ? "../hyr.html" : "hyr.html";
-    });
+    logoutButton.textContent = "Dil nga llogaria";
+    logoutButton.addEventListener("click", logOut);
 
-    userRow.append(userEmail, logoutButton);
-    userPanel.append(userLabel, userRow);
+    if (loggedInUser) {
+        const userLabel = document.createElement("span");
+        userLabel.className = "nav-user-label";
+        userLabel.textContent = "Kyçur si";
+
+        const userEmail = document.createElement("strong");
+        userEmail.className = "nav-user-email";
+        userEmail.textContent = loggedInUser;
+
+        const userRow = document.createElement("div");
+        userRow.className = "nav-user-row";
+        userRow.append(userEmail);
+        userPanel.append(userLabel, userRow);
+    }
+
+    userPanel.append(logoutButton);
     nav.appendChild(userPanel);
 }
 

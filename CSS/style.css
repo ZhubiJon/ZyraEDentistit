@@ -606,12 +606,16 @@ a {
 }
 
 .nav-logout {
+    width: 100%;
+    margin-top: 0.4rem;
     padding: 0.4rem 0.75rem;
     border: 1px solid rgba(255, 255, 255, 0.65);
     border-radius: var(--radius);
     background: transparent;
     color: var(--white);
     font: inherit;
+    font-weight: 600;
+    text-align: center;
     cursor: pointer;
 }
 
