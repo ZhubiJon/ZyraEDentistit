@@ -902,6 +902,7 @@ a {
 .pediatrike-page,
 .stomatologji-page,
 .estetike-page,
+.preventive-page {
     width: min(100%, 1120px);
     max-width: none;
     min-height: auto;
@@ -914,6 +915,7 @@ a {
 .pediatrike-hero,
 .stomatologji-hero,
 .estetike-hero,
+.preventive-hero {
     display: grid;
     grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
     align-items: center;
@@ -930,6 +932,7 @@ a {
 .pediatrike-copy h1,
 .stomatologji-copy h1,
 .estetike-copy h1,
+.preventive-copy h1 {
     color: var(--teal-dark);
     font-size: clamp(2.5rem, 5vw, 4rem);
     line-height: 1.1;
@@ -940,6 +943,7 @@ a {
 .pediatrike-copy .service-detail-intro,
 .stomatologji-copy .service-detail-intro,
 .estetike-copy .service-detail-intro,
+.preventive-copy .service-detail-intro {
     max-width: 520px;
     margin: 1rem 0 1.5rem;
 }
@@ -949,6 +953,7 @@ a {
 .pediatrike-visual,
 .stomatologji-visual,
 .estetike-visual,
+.preventive-visual {
     position: relative;
     overflow: hidden;
     margin: 0;
@@ -962,6 +967,7 @@ a {
 .pediatrike-visual img,
 .stomatologji-visual img,
 .estetike-visual img,
+.preventive-visual img {
     display: block;
     width: 100%;
     aspect-ratio: 2 / 1;
@@ -973,6 +979,7 @@ a {
 .protetika-visual img,
 .pediatrike-visual img,
 .stomatologji-visual img,
+.preventive-visual img {
     aspect-ratio: 3 / 2;
 }
 
@@ -985,6 +992,7 @@ a {
 .pediatrike-visual:hover img,
 .stomatologji-visual:hover img,
 .estetike-visual:hover img,
+.preventive-visual:hover img {
     transform: scale(1.03);
 }
 
@@ -993,6 +1001,7 @@ a {
 .pediatrike-details,
 .stomatologji-details,
 .estetike-details,
+.preventive-details {
     max-width: 800px;
     margin: 3rem auto 0;
 }
@@ -1002,6 +1011,7 @@ a {
 .pediatrike-details h2,
 .stomatologji-details h2,
 .estetike-details h2,
+.preventive-details h2 {
     margin-top: 0;
     color: var(--teal-dark);
 }
@@ -1011,6 +1021,7 @@ a {
 .pediatrike-details .service-includes,
 .stomatologji-details .service-includes,
 .estetike-details .service-includes,
+.preventive-details .service-includes {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 0.75rem;
@@ -1028,6 +1039,7 @@ a {
 .pediatrike-details .service-includes li,
 .stomatologji-details .service-includes li,
 .estetike-details .service-includes li,
+.preventive-details .service-includes li {
     padding: 0.85rem 1rem;
     border-radius: var(--radius);
     background: var(--sky);
@@ -1039,6 +1051,7 @@ a {
     .pediatrike-page,
     .stomatologji-page,
     .estetike-page,
+    .preventive-page {
         padding: 2rem 1.25rem;
     }
 
@@ -1047,6 +1060,7 @@ a {
     .pediatrike-hero,
     .stomatologji-hero,
     .estetike-hero,
+    .preventive-hero {
         grid-template-columns: 1fr;
         gap: 1.5rem;
     }
@@ -1056,6 +1070,7 @@ a {
     .pediatrike-details .service-includes,
     .stomatologji-details .service-includes,
     .estetike-details .service-includes,
+    .preventive-details .service-includes {
         grid-template-columns: 1fr;
     }
 }
