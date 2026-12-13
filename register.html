@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Regjistrohu | Klinika Dentare Buzëqeshja</title>
+  <link rel="stylesheet" href="CSS/style.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">Buzëqeshja</a>
+    <button class="nav-toggle" aria-label="Hap menunë" aria-expanded="false">Menu</button>
+    <nav aria-label="Navigimi kryesor">
+      <ul class="nav-list">
+        <li><a href="index.html">Ballina</a></li>
+        <li><a href="sherbimet.html">Shërbimet</a></li>
+        <li><a href="ekipi.html">Ekipi</a></li>
+        <li><a href="hyr.html">Hyr</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="auth-page">
+      <div class="auth-card">
+        <p class="eyebrow">Krijoni llogarinë tuaj</p>
+        <h1>Regjistrohu</h1>
+        <p class="auth-intro">Plotësoni të dhënat për të krijuar llogarinë tuaj.</p>
+
+        <form class="auth-form" method="post">
+          <label for="full-name">Emri dhe mbiemri</label>
+          <input id="full-name" name="name" type="text" autocomplete="name" placeholder="Emri juaj" required>
+
+          <label for="register-email">Email</label>
+          <input id="register-email" name="email" type="email" autocomplete="email" placeholder="emri@example.com" required>
+
+          <label for="phone">Numri i telefonit</label>
+          <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="044 000 000">
+
+          <label for="register-password">Fjalëkalimi</label>
+          <input id="register-password" name="password" type="password" autocomplete="new-password" minlength="8" placeholder="Të paktën 8 karaktere" required>
+
+          <label for="confirm-password">Konfirmo fjalëkalimin</label>
+          <input id="confirm-password" name="confirm-password" type="password" autocomplete="new-password" minlength="8" placeholder="Shkruaje përsëri fjalëkalimin" required>
+
+          <button class="btn auth-submit" type="submit">Krijo llogarinë</button>
+        </form>
+
+        <p class="auth-register">Keni tashmë llogari? <a href="hyr.html">Hyni këtu</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Klinika Dentare Buzëqeshja · Rruga Nënë Tereza 12, Prishtinë</p>
+    <p>Tel: 044 000 000 · Hënë–Shtunë 09:00–19:00</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hyr | Klinika Dentare Buzëqeshja</title>
+  <link rel="stylesheet" href="CSS/style.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">Buzëqeshja</a>
+    <button class="nav-toggle" aria-label="Hap menunë" aria-expanded="false">Menu</button>
+    <nav aria-label="Navigimi kryesor">
+      <ul class="nav-list">
+        <li><a href="index.html">Ballina</a></li>
+        <li><a href="sherbimet.html">Shërbimet</a></li>
+        <li><a href="ekipi.html">Ekipi</a></li>
+        <li><a href="hyr.html" class="active" aria-current="page">Hyr</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="auth-page">
+      <div class="auth-card">
+        <p class="eyebrow">Mirë se u kthyet</p>
+        <h1>Hyr në llogarinë tënde</h1>
+        <p class="auth-intro">Shkruani të dhënat tuaja për të vazhduar.</p>
+        <form id="login-form" class="auth-form" method="post">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" placeholder="emri@example.com" required>
+          <label for="password">Fjalëkalimi</label>
+          <div class="password-field">
+            <input id="password" name="password" type="password" autocomplete="current-password" placeholder="Shkruani fjalëkalimin" required>
+            <button class="password-toggle" type="button" aria-controls="password" aria-pressed="false">Shfaq</button>
+          </div>
+          <button class="btn auth-submit" type="submit">Hyr</button>
+        </form>
+        <p class="auth-register">Nuk keni llogari? <a href="register.html">Regjistrohuni</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Klinika Dentare Buzëqeshja · Rruga Nënë Tereza 12, Prishtinë</p>
+    <p>Tel: 044 000 000 · Hënë–Shtunë 09:00–19:00</p>
+  </footer>
+</body>
+</html>
